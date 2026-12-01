@@ -719,7 +719,7 @@ const feeds = [
     "id": "kompass",
     "title": "De 10 siste fra Kompass",
     "season": null,
-    "enabled": false
+    "enabled": true
   },
   {
     "id": "kongerekka",
@@ -771,7 +771,9 @@ const feeds = [
     "id": "kringkastingsorkestret_",
     "title": "De 10 siste fra Kringkastingsorkestret ",
     "season": "LATEST_SEASON",
-    "enabled": false
+    "enabled": false,
+    "ignore": true,
+    "hidden": true
   },
   {
     "id": "kroppen",
