@@ -5,6 +5,10 @@ on:
   schedule:
    - cron: '15 5 * * *'
 
+concurrency:
+  group: feeds-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   update-feeds:
     runs-on: ubuntu-24.04
@@ -13,6 +17,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
+          ref: master
           fetch-depth: 0
 
       - name: Setup Python
@@ -29,9 +34,13 @@ jobs:
       - name: Execute feed generation script
         run: python generate_feeds.py
           
+      - name: Get latest changes before pushing
+        run: git -c user.name="Feed Updater" -c user.email=actions@github.com pull --rebase --autostash origin master
+
       - name: Auto-commit changes and push
         uses: stefanzweifel/git-auto-commit-action@v6
         with:
           commit_message: "chore(auto): Update podcast feed(s)"
           commit_author: Feed Updater <actions@github.com>
-          file_pattern: docs/
+          file_pattern
+          : docs/         file_pattern: docs/
