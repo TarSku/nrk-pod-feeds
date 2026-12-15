@@ -288,8 +288,8 @@
     },
     {
         "id": "eventyrerne",
-        "title": "De 10 siste fra Eventyrerne: Jakten på spektralsteinene",
-        "season": null,
+        "title": "De 10 siste fra Eventyrerne",
+        "season": "LATEST_SEASON",
         "enabled": false
     },
     {
@@ -1475,7 +1475,7 @@
         "id": "spor",
         "title": "De 10 siste fra Spor",
         "season": "LATEST_SEASON",
-        "enabled": true
+        "enabled": false
     },
     {
         "id": "sportsdesken_brenner",
