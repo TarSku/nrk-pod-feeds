@@ -8,99 +8,100 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:26:44 +0000</lastBuildDate>
-    <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:40:17 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w.jpg"/>
     <item>
-      <title>Søndag hos Nelvik</title>
-      <description><![CDATA[På andre søndag i advent har Ronny tatt med gaver hjem til Live. Og Live har laget musikalske gaver med SKAAR og Kristoffer Lo.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/f647c2ad-d717-4648-bf0a-ff71b09c37c7_7070615d-c3ea-4993-a81f-e9f7880ee98d_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/f647c2ad-d717-4648-bf0a-ff71b09c37c7_7070615d-c3ea-4993-a81f-e9f7880ee98d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>33:13</itunes:duration>
-      <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ZUXnDeXrZuE-ZFYxKF0GiAfbx8IEcSmNUf1IjhSbCCDQ.jpg"/>
+      <title>Deilig er jorden-potpurri</title>
+      <description><![CDATA[Julekakevinneren avsløres, Live synger Askepott-sangen på norsk, og lytterne deler sin “deilig er jorden”-lyd. God jul!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/50ead0af-ae37-48a2-9fe8-d9c1bb95c32d_0d29bc9f-cb22-4028-935e-4eb877b45fdc_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/50ead0af-ae37-48a2-9fe8-d9c1bb95c32d_0d29bc9f-cb22-4028-935e-4eb877b45fdc_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>33:42</itunes:duration>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/wgHZ1cmM2-3k7uBXlGV6iwcHI8qEAO_BkzoW1QJlsy8g.jpg"/>
     </item>
     <item>
-      <title>«Frohe Weihnachten»</title>
-      <description><![CDATA[Vi inviterer til tysk jul i kottet. Live imponerer Ronny med jodling, men ikke med språkkunnskaper.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/396f7594-67c0-4d13-a038-f4ad2fbb8b52_9c841a3c-787a-4bd0-976c-58d5531e66af_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/396f7594-67c0-4d13-a038-f4ad2fbb8b52_9c841a3c-787a-4bd0-976c-58d5531e66af_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>30:13</itunes:duration>
-      <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/pOAuSuJA0QgOw7PMGoeVAwCJL0ZHslW0Y7TNDq7_5IVw.jpg"/>
+      <title>Grøt og kåte gummibjørner</title>
+      <description><![CDATA[Det blir grøten før grøten, Ronny utsettes for årets nest siste badebombekalender-luke, og Lives britiske gamle dame dukker opp. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/9eefa001-15a1-4139-814b-fa1cab4b23e1_92e4155c-4060-49b7-9ab1-caa08a4a6739_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/9eefa001-15a1-4139-814b-fa1cab4b23e1_92e4155c-4060-49b7-9ab1-caa08a4a6739_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>31:25</itunes:duration>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/4X3YrIB0iC4bclvb2xhQoAwJ66-gAaM4yL3_SiWq2D5A.jpg"/>
     </item>
     <item>
-      <title>Ronnys julecocktail</title>
-      <description><![CDATA[Ronny har bada og stekt brød på grillen. Live smaker Ronnys julecocktail, og kan Fergie gi julestemning?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/4bbdfc40-45d6-4013-bf2f-3d230c6e781a_9370a374-32b3-4195-8f3e-cbe4fe7c09b0_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/4bbdfc40-45d6-4013-bf2f-3d230c6e781a_9370a374-32b3-4195-8f3e-cbe4fe7c09b0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>29:12</itunes:duration>
-      <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/6KDR_8cH6uV5P1V1wiuY0gxciq534q33qnP9JfvthJxA.jpg"/>
+      <title>Lives orgelkonsert</title>
+      <description><![CDATA[Live har debutert som organist i Oslo domkirke. Og i badebombekalenderen blir enda en sensuell klassiker krysset med Alf Prøysen.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/db022798-0104-431d-8d25-d0598ba8900e_a92188a2-8101-4ab7-8e5c-cc53cb8dcc15_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/db022798-0104-431d-8d25-d0598ba8900e_a92188a2-8101-4ab7-8e5c-cc53cb8dcc15_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>31:50</itunes:duration>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/nLbtMRznOysESZWiLKd62wXZVWxgjim0tRtnlfaP_fgw.jpg"/>
     </item>
     <item>
-      <title>Bestemors fingre lukter gammelt fett</title>
-      <description><![CDATA[Live og Ronny annonserer første vinner i slaget om slaget, og parrer Alf Prøysen og Tom Jones.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/50e6aeed-8c92-4e0a-a29a-335b050600c1_39c2b220-a8ce-429a-977a-84a4ef9d377d_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/50e6aeed-8c92-4e0a-a29a-335b050600c1_39c2b220-a8ce-429a-977a-84a4ef9d377d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>30:47</itunes:duration>
-      <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/QDcQjjefTz_Z-yDnqTZN7wZymEepZvFc5gm_YZge80Vw.jpg"/>
+      <title>Finalekakenes kamp</title>
+      <description><![CDATA[Det julebukkes, det spises krum, det spises smult, Live gruer seg til orgelkonsert og Ronny drar 20 år tilbake til Halden.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/d468fbbd-b21b-4fa3-ade7-4c517acf369b_dd4e7b82-60c3-4c29-ab38-a34e5872c30a_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/d468fbbd-b21b-4fa3-ade7-4c517acf369b_dd4e7b82-60c3-4c29-ab38-a34e5872c30a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>33:03</itunes:duration>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/YvNnzBkEM9FZbSqand-Vgw6b832FIY-zFQKvEKnSui2Q.jpg"/>
     </item>
     <item>
-      <title>Orgelstjerne på besøk</title>
-      <description><![CDATA[Den første bomba går av i Ronnys badebombekalender, og Lives orgelmentor Victoria Ulriksen kommer innom kottet.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/1728ac77-8313-4743-81a9-45ad2b41eb5a_172ebac8-adfd-4ea2-97d6-769972076198_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/1728ac77-8313-4743-81a9-45ad2b41eb5a_172ebac8-adfd-4ea2-97d6-769972076198_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>31:53</itunes:duration>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/QgUo7tQY1C5xby1MKBu7eQXAMTlhQQVm81qZU_CerOGg.jpg"/>
+      <title>Trolldeig og Zimmermann</title>
+      <description><![CDATA[Det rakner fullstendig når Live skal lage barndommens trolldeig. Heldigvis kan live musikk fra Zimmermann stå for julestemningen.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/e9ad779e-b2d1-4617-851b-2e1c739a742f_1f160d80-023c-4ca0-ac61-9e9ee3639e40_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/e9ad779e-b2d1-4617-851b-2e1c739a742f_1f160d80-023c-4ca0-ac61-9e9ee3639e40_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>32:41</itunes:duration>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/zg6Ur5K8rFMuqovDj00Njgr1whnS-A02jJR-KV2ohHIw.jpg"/>
     </item>
     <item>
-      <title>Slaget om slaget</title>
-      <description><![CDATA[Nissen har pyntet huset til Ronny over natta, vi skal kåre det beste julekakeslaget, og det er litt skilsmissestemning i pipa.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/34278c7f-d088-4e3e-b3b1-755fd3db4e53_8055c7c8-4637-496e-85f6-00632e7f9635_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/34278c7f-d088-4e3e-b3b1-755fd3db4e53_8055c7c8-4637-496e-85f6-00632e7f9635_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>29:19</itunes:duration>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/YPQFWGpTNByEqIY_PyQ3Yg0nODAIPUQAFEs23zhXUS0w.jpg"/>
+      <title>Hjem til Lives  jul</title>
+      <description><![CDATA[På en typisk utfartsdag kjører Live og Ronny til Lives barndomshjem. Og de serverer lydsporet «hjem til jul» på veien. 
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/d474cc62-a75e-47b6-85c3-e2413bdf62bc_da3171e7-fe01-44d1-873e-496ff6e27d15_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/d474cc62-a75e-47b6-85c3-e2413bdf62bc_da3171e7-fe01-44d1-873e-496ff6e27d15_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>49:11</itunes:duration>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/IKu8oAxqSKg9gXH1j7zCPglaL69Cbbu2GotNu3XjOXmQ.jpg"/>
     </item>
     <item>
-      <title>Lives helsereise</title>
-      <description><![CDATA[I dag er det Live som har helsenytt. Mens Ronny kommer med en musikalsk utfordring som vil prege hele førjulstiden til Live.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/2bdefae2-df15-4426-bd61-cf06f31c0647_18b61f47-eeec-4eba-9a1d-786278a847b7_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/2bdefae2-df15-4426-bd61-cf06f31c0647_18b61f47-eeec-4eba-9a1d-786278a847b7_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>29:27</itunes:duration>
-      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w.jpg"/>
+      <title>Nå er det kaos!</title>
+      <description><![CDATA[Live har vært på både desperat julehandel og orgeløving. Ronny disker opp med en «Moscow Jul».]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/0b7e2313-146e-4565-939f-bca68a4dd097_474bbc1c-8f59-472a-a660-5e1a4191cdcb_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/0b7e2313-146e-4565-939f-bca68a4dd097_474bbc1c-8f59-472a-a660-5e1a4191cdcb_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>29:28</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/YolKamRSi40kuQQXXCUfKwXn3YuN6iP_HIvti-6fzoCw.jpg"/>
     </item>
     <item>
-      <title>Å du salige førjulstid</title>
-      <description><![CDATA[Endelig Julestemning igjen! Ronny har vært syk, så nå inviterer Live til frokost med julekalendre fra gamle dager. ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/ca51fc97-8fdd-4db0-85a2-f88673bf1b71_d5033691-cdbd-4b4a-8fef-7d982f937e64_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/ca51fc97-8fdd-4db0-85a2-f88673bf1b71_d5033691-cdbd-4b4a-8fef-7d982f937e64_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>30:15</itunes:duration>
-      <pubDate>Sun, 29 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w.jpg"/>
+      <title>Live får orgelkjeft</title>
+      <description><![CDATA[Skimmer-pappaen kjefter på Live, det smakes på semifinalister, og Ronny har satt store krefter i sving for dagens lyden av jul.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/2b404607-3eb7-4d13-a903-7055f48354d8_4cd8c900-0560-4838-a572-688f5dc2b3f5_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/2b404607-3eb7-4d13-a903-7055f48354d8_4cd8c900-0560-4838-a572-688f5dc2b3f5_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>32:44</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/Nkgt0whG2bOoH2gBnvwDWwf5b0Ah9yfFIZVAPufWcyUA.jpg"/>
     </item>
     <item>
-      <title>Juleinstrumenter i harmoni</title>
-      <description><![CDATA[På selveste julaften samles instrumentene til en siste felles sang, og Live og Ronny lukker pipa for denne gang.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/781f24f1-c3aa-4cb9-9f24-f1c3aa7cb96a_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/781f24f1-c3aa-4cb9-9f24-f1c3aa7cb96a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>31:15</itunes:duration>
-      <pubDate>Wed, 24 Dec 2025 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/DUodQxALdliZ7IDfZVwAAw7wyonpyQbet0BrIxYS7z5A.jpg"/>
+      <title>Spiselige hjemmelagde gaver</title>
+      <description><![CDATA[Live og Ronny er fortsatt isolert i hvert sitt hus, så det blir koselomme på linje. Og Live innrømmer noe om spiselige julegaver.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/d2081b78-02f9-4e1d-9ac5-ff8ac482f0eb_d257e520-628a-48c4-bd2d-5c73efe3ea5d_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/d2081b78-02f9-4e1d-9ac5-ff8ac482f0eb_d257e520-628a-48c4-bd2d-5c73efe3ea5d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>26:17</itunes:duration>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/BG_GyuwNPm1_VqzRWqMAuAgWTaZglW3A1oobOITYyipQ.jpg"/>
     </item>
     <item>
-      <title>Grøten før grøten</title>
-      <description><![CDATA[Det er episoden før episoden, med en vakker kjærlighetshistorie i pipa og Julestemnings egen “Grevinnen og hovmesteren”.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/0f62fc92-5632-4e8c-a2fc-9256324e8cc3_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/0f62fc92-5632-4e8c-a2fc-9256324e8cc3_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>30:14</itunes:duration>
-      <pubDate>Tue, 23 Dec 2025 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/hVOJLZlSRK-Ldnjo1CLDLwpsB_yjQloGL6wf5k9PLCMA.jpg"/>
+      <title>Hallo, noro!</title>
+      <description><![CDATA[Live og Ronny har fått omgangssyke og sitter i hvert sitt hus. Men det blir semifinale i slaget om slaget likevel!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/bacd613c-7847-439e-b11f-db2c019efb52_61f2863b-b430-4891-8d15-db95f02703d9_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/bacd613c-7847-439e-b11f-db2c019efb52_61f2863b-b430-4891-8d15-db95f02703d9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>32:15</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/GimgtSWd6J93cPVDfpHrCA2aYtE36El9J_mKz3tS_Yeg.jpg"/>
     </item>
   </channel>
 </rss>

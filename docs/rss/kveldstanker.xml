@@ -8,10 +8,64 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:04:26 +0000</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:40:32 +0000</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/En_xP2amWxAhDtLbn8lnsgvmzEN1nzWO8xdy1x65rreA.jpg"/>
+    <item>
+      <title>Tøflene- med Lena Lindahl</title>
+      <description><![CDATA[- Et nissebesøk på julaften er et deilig mysterium for barn, forteller Lena Lindahl.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/105b631c-af1b-40f4-8ea2-6a8e5bdf14d6_77831003-438e-4b30-b78e-bb70230e0a9b_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/105b631c-af1b-40f4-8ea2-6a8e5bdf14d6_77831003-438e-4b30-b78e-bb70230e0a9b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>03:07</itunes:duration>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ZUzTnffMeIYeVXHPrezMyAIgRhMGO8XXqyTxIEpvuOxA.jpg"/>
+    </item>
+    <item>
+      <title>Juleminner - med Miriam Våga</title>
+      <description><![CDATA[- Jeg har heldigvis massevis av uperfekte juleminner, forteller Miriam Våga]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/c16dfac7-7969-4d6f-8503-bb5fb1638421_82958fd5-b240-4cc6-b69d-85347bc7f797_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/c16dfac7-7969-4d6f-8503-bb5fb1638421_82958fd5-b240-4cc6-b69d-85347bc7f797_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:51</itunes:duration>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/aRIlWUZUajBD9lC3JJ6E8wiojXQUNgH2B41RSpAPMxIQ.jpg"/>
+    </item>
+    <item>
+      <title>Grøt - med Lia Ciobanu Andresen</title>
+      <description><![CDATA[- Det verste jeg vet er grøt, forteller Lia Ciobanu Andresen.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/b8aa958c-1d87-4a0d-a808-640e9e622ca2_9c3dbd12-2ffd-41ab-a71f-6284fd750836_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/b8aa958c-1d87-4a0d-a808-640e9e622ca2_9c3dbd12-2ffd-41ab-a71f-6284fd750836_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>03:25</itunes:duration>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/cPrX8rxaTw5Ebp7KsLZokQ663aeyte_oNrjxWy6Ji4sA.jpg"/>
+    </item>
+    <item>
+      <title>Tenker på deg - med Stein Midtlund</title>
+      <description><![CDATA[- Telefonlisten min er full av vennskap som er satt på pause, forteller Stein Midtlund.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/f532bb8f-e6df-4707-86fb-d9ec542ae8e8_f82c7e03-05c8-49da-86a2-7dffe389059a_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/f532bb8f-e6df-4707-86fb-d9ec542ae8e8_f82c7e03-05c8-49da-86a2-7dffe389059a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:30</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/74a4XqBpVhSi6YNfmerwTQ_TxQQRyfHaeKsLITEBrEvg.jpg"/>
+    </item>
+    <item>
+      <title>Spor - med Lena Lindahl</title>
+      <description><![CDATA[- Jeg tror vi kan føle oss alene fordi vi ikke ser noen spor vi trenger å se, forteller Lena Lindahl.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/96baaed7-4bde-4e6e-8b44-4137bca25b63_7ad7dc20-07af-456e-84b9-9ee033c158ce_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/96baaed7-4bde-4e6e-8b44-4137bca25b63_7ad7dc20-07af-456e-84b9-9ee033c158ce_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>03:11</itunes:duration>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ZUzTnffMeIYeVXHPrezMyAIgRhMGO8XXqyTxIEpvuOxA.jpg"/>
+    </item>
+    <item>
+      <title>Jolegåva - med Marie Tveiten</title>
+      <description><![CDATA[Kor tidleg i forhaldet kan ein kjøpe jolegåve til kvarandre, undrar musikaren og forfatteren Marie Tveiten.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/398a5c09-a91a-4076-8137-9c33b697d9d9_5f145561-62d4-46d9-bffd-56f13ed5a15b_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/398a5c09-a91a-4076-8137-9c33b697d9d9_5f145561-62d4-46d9-bffd-56f13ed5a15b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:54</itunes:duration>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/t_oBRSQPU0b_s9PNphNWhg7Bv8PSti4zW1tjvPNj0pCA.jpg"/>
+    </item>
     <item>
       <title>Julesyndrom- med Ann Helen Kolås Ingebrigtsen</title>
       <description><![CDATA[Kva med oss som ikkje er så hekta på jul, undrar forfattaren Ann Helen Kolås Ingebrigtsen. ]]></description>
@@ -48,60 +102,6 @@
       <itunes:duration>02:54</itunes:duration>
       <pubDate>Tue, 24 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/CLSQ55Dq4GHTo0XmrkRCxQYW344iPOztAez2RDKGc1Kw.jpg"/>
-    </item>
-    <item>
-      <title>Skole - med Terje Torkildsen</title>
-      <description><![CDATA[Hvorfor har vi begynt å gjemme bort skolene våre, spør forfatteren Terje Torkildsen.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/06e7734f-960e-4295-bb2d-8f3665e91571_c0a33dd9-f7b4-4c5c-9af9-fa7d6fa33b38_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/06e7734f-960e-4295-bb2d-8f3665e91571_c0a33dd9-f7b4-4c5c-9af9-fa7d6fa33b38_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>02:34</itunes:duration>
-      <pubDate>Wed, 18 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/MIaaiCXe_AzVkp3CFJ-YoA41qjANNIq2JqgQomYQq87Q.jpg"/>
-    </item>
-    <item>
-      <title>Dagbok - med Ingelin Røssland</title>
-      <description><![CDATA[Det er ein type bøker forfattaren Ingelin Røssland  aldri har likt - dagbøker.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/4bbe58d3-2478-4384-824b-3287680a3d44_b2ac9c14-e317-45c8-82a3-13e94ef7e710_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/4bbe58d3-2478-4384-824b-3287680a3d44_b2ac9c14-e317-45c8-82a3-13e94ef7e710_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>02:45</itunes:duration>
-      <pubDate>Tue, 17 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ZKOUbqyomccDRNvQqWQj5gTlUTR5Jefxd3eKJ6pwHmDg.jpg"/>
-    </item>
-    <item>
-      <title>Puls - med  Elin Sofye Rabbevåg</title>
-      <description><![CDATA[Musikk er pulsen vår, det er liv og felleskap, forteller musiker og musikkpedagog Elin Sofye Rabbevåg]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/35fbcd23-6218-4251-958d-f6cde71f5749_f17ade8e-a6b6-44ff-89d9-999672b47f9b_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/35fbcd23-6218-4251-958d-f6cde71f5749_f17ade8e-a6b6-44ff-89d9-999672b47f9b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>03:03</itunes:duration>
-      <pubDate>Wed, 11 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/u4DEViXCzqxv1l8mOqXoDA68rtOTluhok4gH9z6UxWDw.jpg"/>
-    </item>
-    <item>
-      <title>Godhet - med Lena Lindahl</title>
-      <description><![CDATA[Det er så mye ondskap rundt oss at vi fort kan glemme at det finnes mye godhet også, forteller forfatteren Lena Lindahl.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/bae21162-0709-4d24-88ab-6351baaab6a5_420b7409-e098-404b-8d7d-41e71f35a2e3_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/bae21162-0709-4d24-88ab-6351baaab6a5_420b7409-e098-404b-8d7d-41e71f35a2e3_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>03:11</itunes:duration>
-      <pubDate>Tue, 10 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ZUzTnffMeIYeVXHPrezMyAIgRhMGO8XXqyTxIEpvuOxA.jpg"/>
-    </item>
-    <item>
-      <title>Tradwives - med Gunn Marit Nisja</title>
-      <description><![CDATA[Karriere ute, eller hjemme? Ikke alle kvinner kan velge, forteller forfatteren Gunn Marit Nisja.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/a3ddb278-9482-453c-ae75-e1438e4b2d0a_d96dd49c-17a8-4010-b697-4a6fae5ea6cb_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/a3ddb278-9482-453c-ae75-e1438e4b2d0a_d96dd49c-17a8-4010-b697-4a6fae5ea6cb_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>02:35</itunes:duration>
-      <pubDate>Wed, 04 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/mTK509RkSftPrg2n5FaVngc2T97fS6iQybFe81bD-G0Q.jpg"/>
-    </item>
-    <item>
-      <title>Stillasfilosofi - med Terje Torkildsen</title>
-      <description><![CDATA[Det er mangt en kan tenke på i et stillas, forteller komiker og forfatter Terje Torkildsen.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/7f08cc09-e336-4b3b-80c9-eae4cbd5731a_94dbe150-d421-4c8a-8932-889874f80caf_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/7f08cc09-e336-4b3b-80c9-eae4cbd5731a_94dbe150-d421-4c8a-8932-889874f80caf_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>02:48</itunes:duration>
-      <pubDate>Tue, 03 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/MIaaiCXe_AzVkp3CFJ-YoA41qjANNIq2JqgQomYQq87Q.jpg"/>
     </item>
   </channel>
 </rss>

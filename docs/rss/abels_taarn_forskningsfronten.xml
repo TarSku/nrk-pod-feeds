@@ -8,10 +8,56 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:24:29 +0000</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:39:42 +0000</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw.jpg"/>
+    <item>
+      <title>Vår julegave til deg</title>
+      <description><![CDATA[Årets julegave fra Abels tårn til våre lyttere pakkes opp. Hint: klokker som tikker ulikt, og tog som kjører nær lyshastigheten.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/0cacee8d-c9fc-40bd-8a2b-e11742381255_c1da8856-c255-437a-a8e5-4e17824999b4_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/0cacee8d-c9fc-40bd-8a2b-e11742381255_c1da8856-c255-437a-a8e5-4e17824999b4_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>30:32</itunes:duration>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/NFzuXwrdhQbBZ8Mv66K5-QhiK4N_bzhUoOnCLTpVP-uw.jpg"/>
+    </item>
+    <item>
+      <title>Troen på opioider</title>
+      <description><![CDATA[Ny norsk forskning viser at vi opioider ikke hjelper mot indre smerte. Men vi tror det gjør det, og tar mer.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/4d0ac99f-3158-4c98-be51-dc05d39a0528_ca62359b-d9ef-401f-ab92-4424ee7017c7_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/4d0ac99f-3158-4c98-be51-dc05d39a0528_ca62359b-d9ef-401f-ab92-4424ee7017c7_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>27:28</itunes:duration>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
+    </item>
+    <item>
+      <title>Rudolfs bløff er avslørt</title>
+      <description><![CDATA[Reinsdyret er ikke den du tror. Multiversteori kan løse nissens problem. Og enkel fysikk gir solide pepperkakehus ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/65888cc6-81b1-451b-a9f3-b626ad8284fe_87619627-2d26-487e-8fbd-f4279047672b_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/65888cc6-81b1-451b-a9f3-b626ad8284fe_87619627-2d26-487e-8fbd-f4279047672b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>30:19</itunes:duration>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/NFzuXwrdhQbBZ8Mv66K5-QhiK4N_bzhUoOnCLTpVP-uw.jpg"/>
+    </item>
+    <item>
+      <title>Stoler du på roboter?</title>
+      <description><![CDATA[Ja skremmende mye, i følge ny forskning. Dessuten, urinlukt kan redde deg. Og vi vet nå hva forskere oftest spør KI om]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/45a38732-7fb1-4390-8628-3bee02604040_f2620135-f2e1-4108-88af-2c13475322f9_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/45a38732-7fb1-4390-8628-3bee02604040_f2620135-f2e1-4108-88af-2c13475322f9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>27:48</itunes:duration>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
+    </item>
+    <item>
+      <title>Unge har mindre sex</title>
+      <description><![CDATA[Ingen vet hvorfor. Dessuten, hjerneskade gjør at noen ser katteøyne på folk. Og ny tannbørste dreper plakk med strøm 
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/909139a8-199b-4055-bd87-eaf29960ba2a_8014a38c-992a-440c-8b34-7448495201e6_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/909139a8-199b-4055-bd87-eaf29960ba2a_8014a38c-992a-440c-8b34-7448495201e6_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>26:23</itunes:duration>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/BWmcbAaKjcbCEKU1tt6pEwHEDyOviIeuJOnAmol7wfsw.jpg"/>
+    </item>
     <item>
       <title>Er nettbanken din i fare?</title>
       <description><![CDATA[KI har løst mattegåten om kryptering. Dessuten, overbeskytta barn kan bli syke. Og enhjørninghorn finnes ]]></description>
@@ -57,54 +103,6 @@
       <itunes:duration>57:15</itunes:duration>
       <pubDate>Mon, 23 Nov 2026 20:48:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/uXcEIhhEo-Qyhgz2HULQXQbidazCjbsQa4Ybnnfp4HLg.jpg"/>
-    </item>
-    <item>
-      <title>Sliten av å bruke KI?</title>
-      <description><![CDATA[Du er ikke alene. Dessuten, mystisk mattebok er dekodet. Og elefanter lærer oss noe nytt]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/dd14940d-0f1d-4ec7-8d58-b4023ec10fd5_2ce40289-f8f2-4e89-b055-4f5fc4fa1a67_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/dd14940d-0f1d-4ec7-8d58-b4023ec10fd5_2ce40289-f8f2-4e89-b055-4f5fc4fa1a67_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>31:21</itunes:duration>
-      <pubDate>Mon, 23 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
-    </item>
-    <item>
-      <title>Vil du til månen?</title>
-      <description><![CDATA[Nasa trenger flere astronauter. Dessuten, endelig er dinosaurblod funnet. Og urskogen er ikke sånn vi trodde
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/1d0a3d6a-52ac-4d08-a03c-be0af08ce3f6_07d66d80-d870-4700-9c03-61df1fe52ed2_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/1d0a3d6a-52ac-4d08-a03c-be0af08ce3f6_07d66d80-d870-4700-9c03-61df1fe52ed2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>28:10</itunes:duration>
-      <pubDate>Wed, 18 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/GnT5ffC93gdUfxrE4znrmw0FWeVoJnBIGqKU3ZZed22A.jpg"/>
-    </item>
-    <item>
-      <title>Slik nailer du smalltalk</title>
-      <description><![CDATA[Forskere fant trikset. Dessuten, flaks løste kjemigåte. Og periodisk faste hjelper Huntington-pasienter]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/6aa63b4c-36bf-476b-846c-e30f6b172e90_ccc817dd-2101-4e6c-9c2c-3e5cce3cf1ef_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/6aa63b4c-36bf-476b-846c-e30f6b172e90_ccc817dd-2101-4e6c-9c2c-3e5cce3cf1ef_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>29:51</itunes:duration>
-      <pubDate>Mon, 16 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/BWmcbAaKjcbCEKU1tt6pEwHEDyOviIeuJOnAmol7wfsw.jpg"/>
-    </item>
-    <item>
-      <title>Kjipt med jetlag?</title>
-      <description><![CDATA[Da vet du hvordan trekkfuglene har det. Dessuten, Edderkopper har rem-søvn, og noe rart skjer med transplanterte eggstokker
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/fd39fb7f-aa41-47d8-9df6-22f178e840ad_dc80720b-d874-4f52-8892-bb029d505152_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/fd39fb7f-aa41-47d8-9df6-22f178e840ad_dc80720b-d874-4f52-8892-bb029d505152_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>27:07</itunes:duration>
-      <pubDate>Wed, 11 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
-    </item>
-    <item>
-      <title>Demokrati er umulig</title>
-      <description><![CDATA[Formelen går ikke opp. Dessuten, Hitlers DNA er analysert, og Van Goghs "Stjernenatt"
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/0258e404-5a58-424c-861d-fc0cbf6f0905_f9cc13c5-cce9-4f42-8577-ae7106c15fc3_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/0258e404-5a58-424c-861d-fc0cbf6f0905_f9cc13c5-cce9-4f42-8577-ae7106c15fc3_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>31:17</itunes:duration>
-      <pubDate>Mon, 09 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/GnT5ffC93gdUfxrE4znrmw0FWeVoJnBIGqKU3ZZed22A.jpg"/>
     </item>
   </channel>
 </rss>

@@ -8,13 +8,42 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:25:13 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:41:24 +0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
     <item>
+      <title> Frans av Assisi - verdens mest berømte helgen</title>
+      <description><![CDATA[Frans var født rik, men valgte fattigdommen.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/f05eedd8-9d5d-49fb-a00c-4a5220f0ead1_fa0ff774-d666-4356-84d0-d677760e998b_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/f05eedd8-9d5d-49fb-a00c-4a5220f0ead1_fa0ff774-d666-4356-84d0-d677760e998b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>29:48</itunes:duration>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
+    </item>
+    <item>
+      <title> Vi blir kvalt av regler</title>
+      <description><![CDATA[Stadig flere regler, systemer og byråkrati gjør oss utslitte og ulykkelige, hevder tysk stjernesosiolog.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/86df9398-a221-4125-a616-00c5ba1ba88e_a2c77f4a-cbd7-4d7b-ad71-1e112e5d3817_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/86df9398-a221-4125-a616-00c5ba1ba88e_a2c77f4a-cbd7-4d7b-ad71-1e112e5d3817_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>26:42</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
+    </item>
+    <item>
+      <title> Norge - en uventet suksess (4:4)</title>
+      <description><![CDATA[Hvorfor  blir Norge i stadig kåret som verdens mest velstående og demokratiske land?
+Med historiker Terje Tvedt]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/453fcbf0-493b-43e7-9ee4-3c0e36b9198a_f0a64865-035c-4d51-9ad3-80989e632f46_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/453fcbf0-493b-43e7-9ee4-3c0e36b9198a_f0a64865-035c-4d51-9ad3-80989e632f46_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>50:47</itunes:duration>
+      <pubDate>Fri, 11 Dec 2026 11:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
+    </item>
+    <item>
       <title>Lyset kommer (3:4)</title>
-      <description><![CDATA[Vannkraften er Norges hvite kull. Vi bryter med Sverige. Og arbeiderne tar plass ved bordet. Med historiker Terje Tvedt]]></description>
+      <description><![CDATA[ Vi bryter med Sverige. Arbeiderne tar plass ved bordet.  og fossene legges i rør.
+Med historiker Terje Tvedt]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/c72de1cd-f3c2-403b-b63c-221c19734269_acf5b746-61d4-446d-b730-5880f860455c_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/verdiboersen/c72de1cd-f3c2-403b-b63c-221c19734269_acf5b746-61d4-446d-b730-5880f860455c_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>53:27</itunes:duration>
@@ -23,8 +52,8 @@
     </item>
     <item>
       <title> Vikingtid og dansketid  (2:4)</title>
-      <description><![CDATA[Fra imperium til koloni
-Med  historikerTerje Tvedt]]></description>
+      <description><![CDATA[Fra stolt imperium til koloni under den danske kongen
+Med historiker Terje Tvedt]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/f3356acc-9267-44d2-b646-23e8125ec190_e2a9ee76-91ef-430c-a6bf-cf65bc95bcac_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/verdiboersen/f3356acc-9267-44d2-b646-23e8125ec190_e2a9ee76-91ef-430c-a6bf-cf65bc95bcac_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>50:02</itunes:duration>
@@ -32,8 +61,9 @@ Med  historikerTerje Tvedt]]></description>
       <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
     </item>
     <item>
-      <title>Norge før "Norge" (1:4)</title>
-      <description><![CDATA[Et land av vann og jern. Med historiker Terje Tvedt.]]></description>
+      <title>Da de første kom  (1:4)</title>
+      <description><![CDATA[Norge - et land av vann og jern. Kan det forklare hvorfor vi fikk så sent en stat?
+Med historiker Terje Tvedt]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/0508d620-6927-4cc3-984e-9694475866ea_ba8c711d-1ab7-48c8-b786-86f213140e1b_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/verdiboersen/0508d620-6927-4cc3-984e-9694475866ea_ba8c711d-1ab7-48c8-b786-86f213140e1b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>48:24</itunes:duration>
@@ -76,34 +106,6 @@ ansvaret ikke er oppfunnet, sier historiker.]]></description>
       <enclosure url="https://podkast.nrk.no/fil/verdiboersen/ecb8940f-40d0-4412-a1c4-e25a0b4b0672_9f19ffe1-ba60-413b-8e91-a3bc2638e482_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>56:05</itunes:duration>
       <pubDate>Wed, 28 Oct 2026 10:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
-    </item>
-    <item>
-      <title>Stadig mer vann og mat i boden</title>
-      <description><![CDATA[Før skulle vi greie oss selv i 48 timer. Nå er det en uke. Skjer det en ansvarsforskyvning  fra stat til borger? ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/cd2517ad-9d65-40eb-8a3d-c89005eac7ca_b28ee8a6-1ea1-4972-8625-92344ed99ab0_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/cd2517ad-9d65-40eb-8a3d-c89005eac7ca_b28ee8a6-1ea1-4972-8625-92344ed99ab0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>21:05</itunes:duration>
-      <pubDate>Tue, 27 Oct 2026 14:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
-    </item>
-    <item>
-      <title>Lærdommer  fra 8. april 1940</title>
-      <description><![CDATA[8.april 1940 var en ganske vanlig dag i Norge. Hva kan vi lære av det?
-Et bidrag  til P2s beredskapsdag]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/14f4fab9-fdba-4bcf-aa0f-ed7a0415f97b_78466f20-1116-4f2a-b13e-95434845a952_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/14f4fab9-fdba-4bcf-aa0f-ed7a0415f97b_78466f20-1116-4f2a-b13e-95434845a952_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>09:03</itunes:duration>
-      <pubDate>Mon, 26 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
-    </item>
-    <item>
-      <title> Gjentar tysk historie seg?</title>
-      <description><![CDATA[AfD stormer fram. Nå trekkes paralleller til Weimar og 1932]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/79f02b65-e67f-4cbf-aea3-1d33a6eb8e2d_0b7b1662-1c1c-4ff5-95ca-01bad3e6e78c_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/79f02b65-e67f-4cbf-aea3-1d33a6eb8e2d_0b7b1662-1c1c-4ff5-95ca-01bad3e6e78c_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>21:00</itunes:duration>
-      <pubDate>Sun, 18 Oct 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
     </item>
   </channel>

@@ -137,7 +137,7 @@ const feeds = [
   {
     "id": "bok_i_p2",
     "title": "De 10 siste fra Åpen bok",
-    "season": "LATEST_SEASON",
+    "season": null,
     "enabled": true
   },
   {
@@ -197,6 +197,12 @@ const feeds = [
   {
     "id": "debatten",
     "title": "De 10 siste fra Debatten",
+    "season": null,
+    "enabled": true
+  },
+  {
+    "id": "dejpelistie",
+    "title": "De 10 siste fra Dejpelistie",
     "season": null,
     "enabled": true
   },
@@ -288,8 +294,8 @@ const feeds = [
   },
   {
     "id": "eventyrerne",
-    "title": "De 10 siste fra Eventyrerne: Jakten på spektralsteinene",
-    "season": null,
+    "title": "De 10 siste fra Eventyrerne",
+    "season": "LATEST_SEASON",
     "enabled": false
   },
   {
@@ -503,7 +509,7 @@ const feeds = [
     "id": "hele_historien",
     "title": "De 10 siste fra Hele historien",
     "season": "LATEST_SEASON",
-    "enabled": false
+    "enabled": true
   },
   {
     "id": "herreavdelingen",
@@ -615,7 +621,7 @@ const feeds = [
     "id": "juorre",
     "title": "De 10 siste fra Juorre",
     "season": null,
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "kaffipraati",
@@ -1314,6 +1320,12 @@ const feeds = [
     "hidden": true
   },
   {
+    "id": "rets_oeyeblikk_hva_husker_du_best",
+    "title": "De 10 siste fra Årets øyeblikk: Hva husker du best?",
+    "season": null,
+    "enabled": false
+  },
+  {
     "id": "revolusjonen",
     "title": "De 10 siste fra Revolusjonen",
     "season": null,
@@ -1475,7 +1487,7 @@ const feeds = [
     "id": "spor",
     "title": "De 10 siste fra Spor",
     "season": "LATEST_SEASON",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "sportsdesken_brenner",
@@ -1525,7 +1537,7 @@ const feeds = [
     "id": "strid",
     "title": "De 10 siste fra Strid – de norske borgerkrigene",
     "season": null,
-    "enabled": false
+    "enabled": true
   },
   {
     "id": "stroemwasenius",
