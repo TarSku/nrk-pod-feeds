@@ -198,7 +198,7 @@
         "id": "debatten",
         "title": "De 10 siste fra Debatten",
         "season": null,
-        "enabled": true
+        "enabled": false
     },
     {
         "id": "dejpelistie",
@@ -481,7 +481,7 @@
         "id": "hallo_bablo",
         "title": "De 10 siste fra Hallo Bablo",
         "season": null,
-        "enabled": true
+        "enabled": false
     },
     {
         "id": "harald_v",
